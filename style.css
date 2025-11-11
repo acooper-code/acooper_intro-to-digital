@@ -1,0 +1,54 @@
+body {background-color:rgb(59,37,26);}
+
+div {background-color:rgb(231,216,196);
+width:47.25%;
+padding:20px;
+text-align:center;
+margin:auto;
+border-style:solid;
+border-color:rgb(161,90,44);
+}
+
+h1 {
+  text-align:center;
+  color:rgb(161,90,44);
+  font-family:georgia;
+  font-size:50px;
+}
+
+img {
+  display:block;
+  margin:auto;
+  width:50%
+}
+
+p {
+  text-align:center;
+  font-family:verdana;
+}
+
+h2 {
+  text-align:center;
+  color:rgb(161,90,44);
+  font-family:georgia;
+}
+
+ul {
+  text-align:center;
+  list-style-position:inside;
+  font-family:verdana;
+  background-color:rgb(231,216,196)
+}
+
+h3 {
+  text-align:center;
+  color:rgb(111,213,254);
+  font-family:georgia;
+}
+
+ol {
+  text-align:center;
+  list-style-position:inside;
+  font-family:verdana;
+  background-color:rgb(231,216,196)
+}
